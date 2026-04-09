@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">Mbuniwellness</string>
+
+
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+    <string name="meditation">
+        Welcome to our daily meditation Session \n
+        1.Our session begin from 8.00 am \n
+        Meditation requires discipline and commitment.\n
+        2.A lot of people use meditation to reduce their stress levels and develop a deeper concentration.Moreover, meditation is also used by a lot of people to create other beneficial feelings and habits, like a positive outlook, healthy sleep patterns, self-discipline, and even better pain tolerance.\n\n
+        3.Moreover, meditation is also used by a lot of people to create other beneficial feelings and habits, like a positive outlook, healthy sleep patterns, self-discipline, and even better pain tolerance.\n\n
+        4.Its all about discovering the inner you and trying to help you see how valued you are im this world\n
+        5.The evening sessions begin from 4.00 pm to 6.00 pm \n
+        6.lets improve the world together .\n
+    </string>
+    <string name="hydration">
+        Welcome to hydration classes \n
+        Its important for one to drink water\n
+        Its even advised for one to drink 2 liters of water each day .\n
+        We have professional trainers who focus on training people on drinking water \n
+        Water occupies 75% of the world \n
+        Thank you for attending the session\n
+    </string>
+    <string name="exercise">
+        Exercise is a very important task in ones life .\n
+        It keeps you healthy and full of energy\n
+        During your early years one is advised t keep fit because it helps one live
+        with no regrets \n
+        Improves heart health and strengthens muscles\n
+        Boosts mood and reduces stress\n
+        Helps maintain a healthy weight\n
+        Increases energy and stamina\n
+        Lowers risk of diseases like diabetes and high blood pressure\n
+    </string>
+    <string name="progress">
+        To all our customers we wanted to confirm if the sessions we have been having have helped
+        you in one way or another \n
+        The progress you have been having this whole timte has actually helped you \n
+        The main goal is to make you satisfied with our plannning and hoping you
+        will come back again soon enough \n
+        Remember to always love how you are and be comfy with god gave you \n
+
+
+    </string>
+    <string name="weekly">
+Give direction and purpose
+Keep you motivated and focused
+Help measure progress and success
+Improve decision-making
+Build discipline and confidence
+    </string>
+    <string name="motivation">
+Drives you to take action
+Helps you stay focused on goals
+Increases productivity and effort
+Builds resilience during challenges
+Encourages personal growth and success
+    </string>
+
+
+
+
+</resources>
